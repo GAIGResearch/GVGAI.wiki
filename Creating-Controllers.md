@@ -11,7 +11,7 @@ Finally, the method act returns an action of the enum type Types.ACTIONS. The ty
 Be aware that not all games will allow the agent to execute all actions of the type Types.ACTIONS. It is the agent's responsibility to return an action that is allowed for the game being played at the moment. The list of available actions for the given game can be obtained calling the StateObservation method getAvailableActions(), that returns an object of type ArrayList<Types.ACTIONS>.
 
 The following pages show different sample controllers that can help you get started with your controller:
- - [Sample Random Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller)
- - [Sample One Step Look-Ahead Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller)
- - [Sample Genetic Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller)
- - [Sample MCTS Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller)
+ - [Sample Random Controller](https://github.com/GAIGResearch/GVGAI/wiki/Sample-Random-Controller)
+ - [Sample One Step Look-Ahead Controller](https://github.com/GAIGResearch/GVGAI/wiki/Sample-One-Step-Look-Ahead-Controller)
+ - [Sample Genetic Algorithm Controller](https://github.com/GAIGResearch/GVGAI/wiki/Sample-Genetic-Algorithm-Controller)
+ - [Sample MCTS Controller](https://github.com/GAIGResearch/GVGAI/wiki/Sample-MCTS-Controller)

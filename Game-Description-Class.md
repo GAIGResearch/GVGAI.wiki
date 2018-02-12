@@ -1,4 +1,4 @@
 The following pages contains information about the GameDescription class. GameDescription class provides multiple of functions that helps describe the current game. This is a list of functionalities supported by the GameDescription class:
- - [Retrieve different game sprites](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-different-game-sprites)
- - [Generate a test level and forward model](https://github.com/EssexUniversityMCTS/gvgai/wiki/Generate-a-test-level-and-forward-model)
- - [Retrieve game features and interactions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-game-features-and-interactions)
+ - [Retrieve different game sprites](https://github.com/GAIGResearch/GVGAI/wiki/Retrieve-different-game-sprites)
+ - [Generate a test level and forward model](https://github.com/GAIGResearch/GVGAI/wiki/Generate-a-test-level-and-forward-model)
+ - [Retrieve game features and interactions](https://github.com/GAIGResearch/GVGAI/wiki/Retrieve-game-features-and-interactions)

@@ -3,7 +3,7 @@
 
 | SpriteData Class | Description |
 | --- | --- |
-| String type | The type of the current sprite (refer to sprite types in [VGDL section](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)) |
+| String type | The type of the current sprite (refer to sprite types in [VGDL section](https://github.com/GAIGResearch/GVGAI/wiki/Sprites)) |
 | String name | The name used for the current sprite |
 | ArrayList\<String> sprites | Array of all sprite names that depends on this current sprite. For example in aliens, this is the definition of the avatar sprite: avatar > FlakAvatar stype=sam. This example shows that the _sam_ sprite depends on the _avatar_ sprite. |
 | boolean isAvatar | tells you if that sprite is an avatar sprite. |
@@ -20,7 +20,7 @@ You can't have more than one **true** boolean variable but all of them can be **
 
 | TerminationData class | Description |
 | --- | --- |
-| String type | The type of the termination condition which any of the three termination conditions described [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Termination-Conditions). |
+| String type | The type of the termination condition which any of the three termination conditions described [here](https://github.com/GAIGResearch/GVGAI/wiki/Termination-Conditions). |
 | ArrayList\<String> sprites | Array of all sprites that are used in the termination condition checking. |
 | int limit | An integer number used in the comparison of the termination condition. |
 | String win | Check if this condition is a winning or losing condition. In multi player games, win states for all players must be specified, separated by a comma (e.g. win=True,False means that the first player wins, the second loses). |
@@ -30,6 +30,6 @@ You can't have more than one **true** boolean variable but all of them can be **
 
 | InteractionData class | Description |
 | --- | --- |
-| String type | The type of the action happened to the first sprite due to the collision. The list of different actions can be found [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions). |
+| String type | The type of the action happened to the first sprite due to the collision. The list of different actions can be found [here](https://github.com/GAIGResearch/GVGAI/wiki/Interactions). |
 | String scoreChange | The change in score due to this interaction. Zero means it doesn't affect score. In multi player games, score changes for all players must be specified, separated by a comma (e.g. scoreChange=3,-10 means that the first player gets +3 points, while the other loses 10). |
 | ArrayList\<String> sprites | List of sprite names that are used in the current action type (for example _spawnIfHasMore_ spawns a certain sprite if the avatar has more than or equal to a certain amount of resource). |

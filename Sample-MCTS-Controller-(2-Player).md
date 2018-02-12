@@ -1,8 +1,8 @@
 The 2 player sample MCTS controller is programmed in three different classes:
 
-1. [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/sampleMCTS/Agent.java): Main class of the agent, that extends class AbstractMultiPlayer. Implements a constructor and the act function. Catches the player's ID, the number of players in the game, the opponent's ID and the actions available to all the players (saved in a static array).
-2. [SingleMCTSPlayer.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/sampleMCTS/SingleMCTSPlayer.java): Implements MCTS and holds a reference to the root node, object of class SingleTreeNode.
-3. [SingleTreeNode.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/sampleMCTS/SingleTreeNode.java): Each MCTS node, implementing the typical MCTS operations (uct, expand, rollout, backpropagation, etc.).
+1. [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/sampleMCTS/Agent.java): Main class of the agent, that extends class AbstractMultiPlayer. Implements a constructor and the act function. Catches the player's ID, the number of players in the game, the opponent's ID and the actions available to all the players (saved in a static array).
+2. [SingleMCTSPlayer.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/sampleMCTS/SingleMCTSPlayer.java): Implements MCTS and holds a reference to the root node, object of class SingleTreeNode.
+3. [SingleTreeNode.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/sampleMCTS/SingleTreeNode.java): Each MCTS node, implementing the typical MCTS operations (uct, expand, rollout, backpropagation, etc.).
 
 To note, the actions assumed for the opponent are always random.
 

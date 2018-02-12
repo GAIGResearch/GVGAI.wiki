@@ -1,8 +1,8 @@
 The sample RHEA controller implements an online (rolling horizon) evolutionary algorithm to decide the next move to make. At every game step, a (new) small population of individuals is evolved during the 40 ms given. Each individual represents a sequence of actions, and its fitness is calculated with a heuristic that evaluates the state reached after applying all these actions. The move returned is the first action of the best individual found.
  
-The complete code for this agent is contained in a single class: [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singlePlayer/advanced/sampleRHEA/Agent.java) (although it uses a heuristic class, also in the framework: [WinScoreHuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singlePlayer/tools/Heuristics/WinScoreHeuristic.java)). Here, we highlight some interesting parts of this agent.
+The complete code for this agent is contained in a single class: [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/singlePlayer/advanced/sampleRHEA/Agent.java) (although it uses a heuristic class, also in the framework: [WinScoreHuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/singlePlayer/tools/Heuristics/WinScoreHeuristic.java)). Here, we highlight some interesting parts of this agent.
 
-First, the function that evaluates an individual, from [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singlePlayer/advanced/sampleRHEA/Agent.java):
+First, the function that evaluates an individual, from [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/singlePlayer/advanced/sampleRHEA/Agent.java):
 ```
 private double evaluate(Individual individual, StateHeuristic heuristic, StateObservation state) {
 
@@ -40,7 +40,7 @@ private double evaluate(Individual individual, StateHeuristic heuristic, StateOb
         return value;
     }
 ```
-Here is the code of the heuristic that evaluates a given state, used at the end of the function described above, from [WinScoreHuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singlePlayer/tools/Heuristics/WinScoreHeuristic.java). If the game was won or lost, it returns a huge positive (resp. negative) number as fitness. Otherwise, it returns the score of the game at that state.
+Here is the code of the heuristic that evaluates a given state, used at the end of the function described above, from [WinScoreHuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/singlePlayer/tools/Heuristics/WinScoreHeuristic.java). If the game was won or lost, it returns a huge positive (resp. negative) number as fitness. Otherwise, it returns the score of the game at that state.
 ```
 public class WinScoreHeuristic extends StateHeuristic {
 

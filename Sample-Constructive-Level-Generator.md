@@ -1,5 +1,5 @@
 This level generator utilizes the information presented in the _GameDescription_ object to generate better designed levels. For example if the _avatar_ sprite is of type _FlakAvatar_ or _HorizontalAvatar_ (special types of avatar where the avatar can only move horizontally), it should be placed either at the top or the bottom of the level. The generator analyzes the _GameDescription_ object using 
-the _[GameAnalyzer](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)_.
+the _[GameAnalyzer](https://github.com/GAIGResearch/GVGAI/wiki/Game-Analyzer-Class)_.
 
 ![Steps applied in the Constructive generator for Pacman: (1) Build a Level Layout (2) Add an Avatar Sprite (3) Add Harmful Sprites (4) Add Collectible and Other Sprites](https://writelatex.s3.amazonaws.com/qqmjbkwxvqsb/uploads/1840/3412165/1.png)
 

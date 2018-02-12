@@ -1,4 +1,4 @@
-This page describe the `LevelMapping` section in the [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File). Level Mapping is a list of symbols and the corresponding one or more sprites. The main usage of `LevelMapping` section is to help VGDL engine to parse the Level Description Files.  
+This page describe the `LevelMapping` section in the [Game Description File](https://github.com/GAIGResearch/GVGAI/wiki/Game-Description-File). Level Mapping is a list of symbols and the corresponding one or more sprites. The main usage of `LevelMapping` section is to help VGDL engine to parse the Level Description Files.  
   
 The `LevelMapping` section is written in the following format:
 

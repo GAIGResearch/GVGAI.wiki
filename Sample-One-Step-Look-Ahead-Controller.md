@@ -1,4 +1,4 @@
-The Sample One Step Look-Ahead controller implements a simple controller that evaluates the states reached within one move from the current state. The controller tries all available actions in the current state (call to advance), and evaluates the states found after applying each one of these actions. The action that took to the state with the best reward is the one that will be executed. From [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/sampleonesteplookahead/Agent.java):
+The Sample One Step Look-Ahead controller implements a simple controller that evaluates the states reached within one move from the current state. The controller tries all available actions in the current state (call to advance), and evaluates the states found after applying each one of these actions. The action that took to the state with the best reward is the one that will be executed. From [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/sampleonesteplookahead/Agent.java):
 ```
 package sampleonesteplookahead;
 public class Agent extends AbstractPlayer {
@@ -26,7 +26,7 @@ public class Agent extends AbstractPlayer {
 }
 ```
 
-The state evaluation is performed by the class SimpleStateHeuristic, when the method evaluateState is called. The following code shows how this method (from [SimpleStateHeuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/Heuristics/SimpleStateHeuristic.java)) evaluates the given state. Note that it uses some of the methods described in the Forward Model, querying for positions of other sprites in the game.
+The state evaluation is performed by the class SimpleStateHeuristic, when the method evaluateState is called. The following code shows how this method (from [SimpleStateHeuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/Heuristics/SimpleStateHeuristic.java)) evaluates the given state. Note that it uses some of the methods described in the Forward Model, querying for positions of other sprites in the game.
 ```
 public double evaluateState(StateObservation stateObs) {
 

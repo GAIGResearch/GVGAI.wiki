@@ -2,9 +2,9 @@ The sample GA controller implements an online (rolling horizon) genetic algorith
 
 The opponent's action is always considered random.
  
-The complete code for this agent is contained in a single class: [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/sampleGA/Agent.java) (although it uses a multi player version of a heuristic class, also in the framework: [WinScoreHuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/Heuristics/WinScoreHeuristic.java)). Here, we highlight some interesting parts of this agent.
+The complete code for this agent is contained in a single class: [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/sampleGA/Agent.java) (although it uses a multi player version of a heuristic class, also in the framework: [WinScoreHuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/Heuristics/WinScoreHeuristic.java)). Here, we highlight some interesting parts of this agent.
 
-First, the function that evaluates an individual, from [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/sampleGA/Agent.java):
+First, the function that evaluates an individual, from [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/sampleGA/Agent.java):
 ```
 /**
  * StateObservationMulti stateObs: state of the game that can be copied multiple times and advanced with an array of actions of length N (N = number of player in the game), one action for each player (index in the array corresponding to the player's ID).
@@ -40,7 +40,7 @@ private double simulate(StateObservationMulti stateObs, StateHeuristicMulti heur
         return score;
     }
 ```
-The heuristic used in this algorithm is the multi player version of the WinScoreHeuristic, from [WinScoreHuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/heuristics/WinScoreHeuristic.java). If the game was won by this player / lost by the enemy or lost by this player / won by the enemy, it returns a huge positive (resp. negative) number as fitness. Otherwise, it returns the score of this player in that particular game state.
+The heuristic used in this algorithm is the multi player version of the WinScoreHeuristic, from [WinScoreHuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/heuristics/WinScoreHeuristic.java). If the game was won by this player / lost by the enemy or lost by this player / won by the enemy, it returns a huge positive (resp. negative) number as fitness. Otherwise, it returns the score of this player in that particular game state.
 ```
 public class WinScoreHeuristic extends StateHeuristicMulti {
 

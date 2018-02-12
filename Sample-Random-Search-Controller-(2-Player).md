@@ -1,8 +1,8 @@
 The 2 player version of the sample RS controller implements a Random Search method to decide the next move to make. At every game step, one (new) small population of individuals is created and evaluated, including as many individuals during the 40 ms given as possible. Each individual represents a sequence of actions, and its fitness is calculated with a heuristic that evaluates the state reached after applying all these actions. The move returned is the first action of the best individual. Note that no evolution occurs during this process.
  
-The complete code for this agent is contained in a single class: [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/multiPlayer/advanced/sampleRS/Agent.java) (although it uses a heuristic class, also in the framework: [WinScoreHuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/multiPlayer/tools/heuristics/WinScoreHeuristic.java)). Here, we highlight some interesting parts of this agent.
+The complete code for this agent is contained in a single class: [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/multiPlayer/advanced/sampleRS/Agent.java) (although it uses a heuristic class, also in the framework: [WinScoreHuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/multiPlayer/tools/heuristics/WinScoreHeuristic.java)). Here, we highlight some interesting parts of this agent.
 
-First, the function that evaluates an individual, from [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/multiPlayer/advanced/sampleRS/Agent.java). Note that an array of actions must be supplied to the advance function. The opponent model is random:
+First, the function that evaluates an individual, from [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/multiPlayer/advanced/sampleRS/Agent.java). Note that an array of actions must be supplied to the advance function. The opponent model is random:
 ```
 private double evaluate(Individual individual, StateHeuristicMulti heuristic, StateObservationMulti state) {
 
@@ -98,7 +98,7 @@ private void init_pop(StateObservationMulti stateObs) {
                 }});
     }
 ```
-Here is the code of the heuristic that evaluates a given state, used at the end of the function described above, from [WinScoreHuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/multiPlayer/tools/heuristics/WinScoreHeuristic.java). If the game was won or lost, it returns a huge positive (resp. negative) number as fitness. Otherwise, it returns the score of the game at that state.
+Here is the code of the heuristic that evaluates a given state, used at the end of the function described above, from [WinScoreHuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/tracks/multiPlayer/tools/heuristics/WinScoreHeuristic.java). If the game was won or lost, it returns a huge positive (resp. negative) number as fitness. Otherwise, it returns the score of the game at that state.
 ```
 public class WinScoreHeuristic extends StateHeuristicMulti {
 

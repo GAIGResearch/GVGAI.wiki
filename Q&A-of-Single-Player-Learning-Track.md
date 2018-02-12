@@ -7,12 +7,12 @@ TensorFlow has been installed for Python3.5 on the server machine.
 ***
 ### _On the website, you mention the agent has access to the game state. Does that involve the events that happen or only objects and their positions?_
 **Answer:** 
-The game state include the same information as the StateObservation in the planning tracks except the events. The SerializableGameState.java can be found [here](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java### ).
+The game state include the same information as the StateObservation in the planning tracks except the events. The SerializableGameState.java can be found [here](https://github.com/GAIGResearch/GVGAI/blob/master/src/core/game/SerializableStateObservation.java### ).
 ***
 ### _During the validation, is there a limit to how much time can be taken per action (like the 40ms limit in the Planning track)? If so, is 'wait' or 'no action' a valid action?_
 **Answer:** 
 During the validation, the time limits are the same as during testing, and the same as in the planning tracks. The legal actions are the same as in the planning tracks: `ACTION_NIL`, `ACTION_UP`, `ACTION_LEFT`, `ACTION_DOWN`, `ACTION_RIGHT`, `ACTION_USE` and `ACTION_ESCAPE`.
-Please refer to [Types.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/serialization/Types.java) for Java Client or [Types.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/Types.py) for Python Client. 
+Please refer to [Types.java](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-JavaClient/src/serialization/Types.java) for Java Client or [Types.py](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-PythonClient/src/utils/Types.py) for Python Client. 
 ***
 ### _The init function is called every single time the game starts not just one time after the construction of the agent?_
 **Answer:** 
@@ -25,15 +25,15 @@ Both files work correctly on both Unix and Dos-based systems (tested with Linux,
 ***
 ### _I added the code to eclipse IDE, I even listed the GVGAI-JavaClient/src as build path and then followed the online instructions and after lots of modifications for paths and other stuff I got “Server process started [OK]” on the console. So I checked the text files in the log file for errors and I found “Error: Could not find or load main class tracks.singleLearning.utils.JavaServer” this error._
 **Answer:** 
-If this happens, probably you are using Eclipse, please refer to [How to test](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test).
+If this happens, probably you are using Eclipse, please refer to [How to test](https://github.com/GAIGResearch/GVGAI/wiki/How-to-test).
 
 
 ***
 
 ## For more information, please check:
 
-[Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track-Specifications)
+[Single Player Learning Track Specifications](https://github.com/GAIGResearch/GVGAI/wiki/Single-Player-Learning-Track-Specifications)
 
-[Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+[Create an agent](https://github.com/GAIGResearch/GVGAI/wiki/Create-controllers)
 
-[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+[Test an agent](https://github.com/GAIGResearch/GVGAI/wiki/How-to-test)

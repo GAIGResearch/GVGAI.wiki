@@ -1,3 +1,3 @@
 The following pages describes the functionality of GameAnalyzer class supported by the framework. GameAnalayzer supports different functions that can help you in understanding the different game sprites. This is the list of the functions supported:
- - [Get sprite categories](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-sprite-categories)
- - [Get game and sprite features](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-game-and-sprite-features)
+ - [Get sprite categories](https://github.com/GAIGResearch/GVGAI/wiki/Get-sprite-categories)
+ - [Get game and sprite features](https://github.com/GAIGResearch/GVGAI/wiki/Get-game-and-sprite-features)

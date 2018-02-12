@@ -1,4 +1,4 @@
-Level Description File is a 2D Matrix of symbols. The matrix size determine the game level size (Levels are fully observable). Each symbol correspond to one or more sprite at this position in the game level. Symbols are defined in the [LevelMapping](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping) section in the [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File). All avatars must be represented by uppercase letters. All other non-avatar objects can **not** use uppercase letters.
+Level Description File is a 2D Matrix of symbols. The matrix size determine the game level size (Levels are fully observable). Each symbol correspond to one or more sprite at this position in the game level. Symbols are defined in the [LevelMapping](https://github.com/GAIGResearch/GVGAI/wiki/Level-Mapping) section in the [Game Description File](https://github.com/GAIGResearch/GVGAI/wiki/Game-Description-File). All avatars must be represented by uppercase letters. All other non-avatar objects can **not** use uppercase letters.
 
 ## Examples:
 

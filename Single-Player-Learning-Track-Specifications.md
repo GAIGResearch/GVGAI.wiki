@@ -6,11 +6,11 @@ The Single-Player Learning track is based on the GVGAI framework. Different from
 
 This page explains the main competition procedure. For more details about **how to create and test an agent**, please refer to the following pages:
 
-[Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+[Create an agent](https://github.com/GAIGResearch/GVGAI/wiki/Create-controllers)
 
-[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+[Test an agent](https://github.com/GAIGResearch/GVGAI/wiki/How-to-test)
 
-[Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
+[Q&A](https://github.com/GAIGResearch/GVGAI/wiki/Q&A-of-Single-Player-Learning-Track)
 
 If you have any questions, please read the above pages first. If you can not find the answer to your questions, please do not hesitate to send a query to jialin.liu.cn@gmail.com.
 ***
@@ -37,7 +37,7 @@ During the validation, the agent plays 10 times levels 3 and 4 sequentially.
 
 # Framework
 ## Code
-The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gvgai) (master). 
+The framework can be downloaded [here](https://github.com/GAIGResearch/GVGAI) (master). 
 
 ## Structure of the client
 * `gvgai/clients/GVGAI-JavaClient`: It contains the all the necessary classes for client, including the communication via sockets and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Java class that inherits from `utils/AbstractPlayer.java`. This class must be named `Agent.java` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
@@ -46,14 +46,14 @@ During the testing phase, the package can be located in `gvgai/clients/GVGAI-Jav
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-PythonClient/src`.
 
 ## Format of the output required from client
-Please take a look at the very simple sample [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java) or [Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
+Please take a look at the very simple sample [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java) or [Agent.py](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
 
 ***
 
 For more information, please check:
 
-[Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+[Create an agent](https://github.com/GAIGResearch/GVGAI/wiki/Create-controllers)
 
-[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+[Test an agent](https://github.com/GAIGResearch/GVGAI/wiki/How-to-test)
 
-[Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
+[Q&A](https://github.com/GAIGResearch/GVGAI/wiki/Q&A-of-Single-Player-Learning-Track)

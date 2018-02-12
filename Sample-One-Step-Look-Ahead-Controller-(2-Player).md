@@ -4,7 +4,7 @@ The Sample One Step Look-Ahead controller implements a simple controller that ev
 
 Note that the controller catches the player ID and the number of players in the game in the constructor, then derives the opponent's ID.
 
-From [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/sampleonesteplookahead/Agent.java):
+From [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/sampleonesteplookahead/Agent.java):
 ```
 public class Agent extends AbstractMultiPlayer {
     int oppID; //player ID of the opponent
@@ -106,7 +106,7 @@ public class Agent extends AbstractMultiPlayer {
 }
 ```
 
-The state evaluation is performed by the multi player version of the class SimpleStateHeuristic, when the method evaluateState is called. The following code shows how this method (from [SimpleStateHeuristic.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/controllers/multiPlayer/heuristics/SimpleStateHeuristic.java)) evaluates the given state. Note that it uses some of the methods described in the Forward Model, querying for positions of other sprites in the game.
+The state evaluation is performed by the multi player version of the class SimpleStateHeuristic, when the method evaluateState is called. The following code shows how this method (from [SimpleStateHeuristic.java](https://github.com/GAIGResearch/GVGAI/blob/master/src/controllers/multiPlayer/heuristics/SimpleStateHeuristic.java)) evaluates the given state. Note that it uses some of the methods described in the Forward Model, querying for positions of other sprites in the game.
 ```
 public class SimpleStateHeuristic extends StateHeuristicMulti {
 

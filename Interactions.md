@@ -1,4 +1,4 @@
-This section explains the `InteractionSet` section in the [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File). The `InteractionSet` section is responsible for defining the actions that happens when two sprites collides. The defined action affects the first object only. Interactions are written in the following way:
+This section explains the `InteractionSet` section in the [Game Description File](https://github.com/GAIGResearch/GVGAI/wiki/Game-Description-File). The `InteractionSet` section is responsible for defining the actions that happens when two sprites collides. The defined action affects the first object only. Interactions are written in the following way:
 
     InteractionSet
         sprite_1 sprite_2 > interaction parameters
@@ -167,7 +167,7 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 **Description:** Wrap the first sprite around in the game screen.  
 
 ### teleportToExit:
-**Description:** Teleport the first object to a certain sprite position defined in the second sprite (Second sprite should be [Portal](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#portal) sprite). If the certain sprite is not found, it will kill the first sprite.   
+**Description:** Teleport the first object to a certain sprite position defined in the second sprite (Second sprite should be [Portal](https://github.com/GAIGResearch/GVGAI/wiki/Other-Sprites#portal) sprite). If the certain sprite is not found, it will kill the first sprite.   
 
 ### pullWithIt:
 **Description:** Move the first sprite the same amount and direction like the second sprite (used for moving platforms).   
@@ -178,7 +178,7 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 ***
 
 ### collectResource:
-**Description:** Destroy the first object and change the resource value of the second sprite by the a certain amount (The first sprite must be of type [Resource](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#resource)).  
+**Description:** Destroy the first object and change the resource value of the second sprite by the a certain amount (The first sprite must be of type [Resource](https://github.com/GAIGResearch/GVGAI/wiki/Other-Sprites#resource)).  
 
 ### changeResource:
 **Description:** Change the a certain resource value in the first sprite by a certain amount.   
@@ -206,4 +206,4 @@ When avatar B collides with a 'blue' type, update the spawn type 'blue' to 'blue
 
     avatarB blue > updateSpawnType stype=blueB spawnPoint=blockSpawn
 
-When a `weapon` sprite (`weapon` is a defined as [Resource](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#resource) in the [SpriteSet](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)) collides with an `avatar` sprite, the `weapon` sprite will be destroyed and the `avatar` resource will be updated based on the `weapon` defined parameters.
+When a `weapon` sprite (`weapon` is a defined as [Resource](https://github.com/GAIGResearch/GVGAI/wiki/Other-Sprites#resource) in the [SpriteSet](https://github.com/GAIGResearch/GVGAI/wiki/Sprites)) collides with an `avatar` sprite, the `weapon` sprite will be destroyed and the `avatar` resource will be updated based on the `weapon` defined parameters.

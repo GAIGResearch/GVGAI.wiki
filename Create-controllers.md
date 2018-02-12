@@ -8,7 +8,7 @@ This page details the methods to be implemented in the Java agent or Python agen
 At each game tick, 3 types of serialised state observation can be requested by the agent. This section explains the legal serialised state observation types and how to set it.
 
 ## Serialised state observation
-The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers) for detailed information), but the events are not included. 
+The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/GAIGResearch/GVGAI/wiki/Creating-Controllers) for detailed information), but the events are not included. 
 
 The **screenshot** is a png of the actual game screen without frame border and title.
 
@@ -17,7 +17,7 @@ The **screenshot** is a png of the actual game screen without frame border and t
 * `Types.LEARNING_SSO_TYPE.IMAGE`: screenshot and `gameScore`, `gameTick`, `gameWinner`, `isGameOver` and `availableActions`.
 * `Types.LEARNING_SSO_TYPE.BOTH`: serialised `StateObservation` and screenshot.
 
-For more details, please refer to [SerializableStateObservation](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java).
+For more details, please refer to [SerializableStateObservation](https://github.com/GAIGResearch/GVGAI/blob/master/src/core/game/SerializableStateObservation.java).
 
 ## How to set the serialised state observation type
 
@@ -40,14 +40,14 @@ You can re-set the serialised state observation type when a game is stated, init
 ***
 
 # For Java users: Agent class
-A sample random agent: [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java).
+A sample random agent: [Agent.java](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java).
 
-The Agent class should inherit from [utils/AbstractPlayer.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/AbstractPlayer.java).
+The Agent class should inherit from [utils/AbstractPlayer.java](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-JavaClient/src/utils/AbstractPlayer.java).
 ## Constructor of the agent class
     public Agent(SerializableStateObservation sso, ElapsedCpuTimer elapsedTimer){...}
 The constructor receives two parameters:
 
-* `SerializableStateObservation sso`: [SerializableStateObservation](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java) is the serialised `StateObservation` **without forward model**, which is a **String** or **screenshot (.png)**.
+* `SerializableStateObservation sso`: [SerializableStateObservation](https://github.com/GAIGResearch/GVGAI/blob/master/src/core/game/SerializableStateObservation.java) is the serialised `StateObservation` **without forward model**, which is a **String** or **screenshot (.png)**.
 * `ElapsedCpuTimer elapsedTimer`: The `ElapsedCpuTimer` is a class that allows querying for the remaining CPU time the agent has to return an action. You can query for the number of milliseconds passed since the method was called (`elapsedMillis()`) or the remaining time until the timer runs out (`remainingTimeMillis()`).
 The constructor has **1 second**. If `remainingTimeMillis()` ≤ 0, this agent is **disqualified** in the game being played.
 
@@ -77,17 +77,17 @@ During the step 2 of training, after terminating a game and receiving the result
 ***
 
 # For Python users
-A sample random agent: [Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
+A sample random agent: [Agent.py](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
 
-The Agent class should inherit from [utils/AbstractPlayer.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/AbstractPlayer.py).
+The Agent class should inherit from [utils/AbstractPlayer.py](https://github.com/GAIGResearch/GVGAI/blob/master/clients/GVGAI-PythonClient/src/utils/AbstractPlayer.py).
 
 The interface of the Python agent remains the same as the Java agent.
 ***
 
 You may also be interested in:
 
-[Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track-Specifications)
+[Single Player Learning Track Specifications](https://github.com/GAIGResearch/GVGAI/wiki/Single-Player-Learning-Track-Specifications)
 
-[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+[Test an agent](https://github.com/GAIGResearch/GVGAI/wiki/How-to-test)
 
-[Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
+[Q&A](https://github.com/GAIGResearch/GVGAI/wiki/Q&A-of-Single-Player-Learning-Track)

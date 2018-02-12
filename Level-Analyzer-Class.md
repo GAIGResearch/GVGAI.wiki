@@ -1,4 +1,4 @@
-`LevelAnalyzer` class is a helper class used in the [constructive level generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Constructive-Rule-Generator) to help in generating the new game. This class provides multiple functions that helps in analyzing the sprites and the current level. These functions are divided into two main categories:
+`LevelAnalyzer` class is a helper class used in the [constructive level generator](https://github.com/GAIGResearch/GVGAI/wiki/Sample-Constructive-Rule-Generator) to help in generating the new game. This class provides multiple functions that helps in analyzing the sprites and the current level. These functions are divided into two main categories:
 
 ## Numerical Information
 
