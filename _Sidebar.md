@@ -1,5 +1,6 @@
 ## Table of Contents:
 - [GVG Framework](https://github.com/GAIGResearch/GVGAI/wiki/GVG-Framework)
+    - [Competitions' Description](https://github.com/GAIGResearch/GVGAI/wiki/Competition-Description)
     - [Code Structure](https://github.com/GAIGResearch/GVGAI/wiki/Code-Structure)
     - [Creating Controllers](https://github.com/GAIGResearch/GVGAI/wiki/Creating-Controllers)
         - [Sample Random Controller](https://github.com/GAIGResearch/GVGAI/wiki/Sample-Random-Controller)
